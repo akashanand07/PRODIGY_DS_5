@@ -116,3 +116,12 @@ Google Colab – Execution environment
 
 Accidents are influenced by time, weather, and geography.
 Preventive measures such as traffic control during rush hours, better infrastructure in accident-prone states, and awareness campaigns during bad weather can help reduce accident rates.
+
+
+
+<img width="558" height="388" alt="TASK,,,5" src="https://github.com/user-attachments/assets/e2655cde-e05d-4080-914b-d9102ffc3700" />
+<img width="1031" height="402" alt="TASK,5" src="https://github.com/user-attachments/assets/c4c3c42a-cd47-4eba-bce5-79998c092438" />
+<img width="1023" height="473" alt="TASK 5" src="https://github.com/user-attachments/assets/2525ed05-41cc-4a99-9542-d8fecbd8f0b2" />
+<img width="868" height="460" alt="TASK 5" src="https://github.com/user-attachments/assets/ba345d5d-278b-4c8c-956c-c142f33364cf" />
+<img width="859" height="397" alt="TASK5" src="https://github.com/user-attachments/assets/d8aea45e-c069-438e-9a32-6a2b36a7311a" />
+
